@@ -1,0 +1,1976 @@
+{
+  "audio_file": "audio_masked.wav",
+  "language": "ja",
+  "min_pause_ms": 400,
+  "total_dialogues": 246,
+  "dialogues": [
+    {
+      "id": 0,
+      "speaker": "SPEAKER_08",
+      "start": 3.592,
+      "end": 19.331,
+      "duration_ms": 15738,
+      "text": "開始間まではどれくらいかね?"
+    },
+    {
+      "id": 1,
+      "speaker": "UNKNOWN",
+      "start": 19.331,
+      "end": 19.812,
+      "duration_ms": 481,
+      "text": "おそらく20分程度かとあれ?ブレーキがおい!君!"
+    },
+    {
+      "id": 2,
+      "speaker": "SPEAKER_08",
+      "start": 19.812,
+      "end": 20.893,
+      "duration_ms": 1080,
+      "text": "前!前!オスタニアにおい"
+    },
+    {
+      "id": 3,
+      "speaker": "SPEAKER_05",
+      "start": 20.893,
+      "end": 29.143,
+      "duration_ms": 8250,
+      "text": "て我が国の外交官が事故死しただが当局は東の極右政党による暗殺とみている"
+    },
+    {
+      "id": 4,
+      "speaker": "SPEAKER_05",
+      "start": 29.967,
+      "end": 38.34,
+      "duration_ms": 8373,
+      "text": "奴らは我がウェスタリスへの戦争を企てている何としてもその計画を突き止め"
+    },
+    {
+      "id": 5,
+      "speaker": "SPEAKER_15",
+      "start": 38.34,
+      "end": 41.104,
+      "duration_ms": 2763,
+      "text": "ない彼に任せよううちで最も"
+    },
+    {
+      "id": 6,
+      "speaker": "SPEAKER_08",
+      "start": 41.104,
+      "end": 52.822,
+      "duration_ms": 11718,
+      "text": "腕の立つエージェント黄昏約束のものだ外務大臣が面だと"
+    },
+    {
+      "id": 7,
+      "speaker": "UNKNOWN",
+      "start": 52.822,
+      "end": 52.882,
+      "duration_ms": 59,
+      "text": "いう証"
+    },
+    {
+      "id": 8,
+      "speaker": "SPEAKER_08",
+      "start": 52.882,
+      "end": 57.289,
+      "duration_ms": 4407,
+      "text": "拠写真願わるよくやったこれで奴を辞任に"
+    },
+    {
+      "id": 9,
+      "speaker": "UNKNOWN",
+      "start": 57.289,
+      "end": 57.409,
+      "duration_ms": 119,
+      "text": "追い込む次も"
+    },
+    {
+      "id": 10,
+      "speaker": "SPEAKER_08",
+      "start": 61.118,
+      "end": 72.895,
+      "duration_ms": 11776,
+      "text": "コ"
+    },
+    {
+      "id": 11,
+      "speaker": "UNKNOWN",
+      "start": 72.895,
+      "end": 72.935,
+      "duration_ms": 40,
+      "text": "ード"
+    },
+    {
+      "id": 12,
+      "speaker": "SPEAKER_08",
+      "start": 72.935,
+      "end": 85.934,
+      "duration_ms": 12998,
+      "text": "ネーム黄昏男はスパイだった世界各国が水面下で熾烈な情報戦を繰り広げていた時代男は"
+    },
+    {
+      "id": 13,
+      "speaker": "SPEAKER_00",
+      "start": 85.934,
+      "end": 89.259,
+      "duration_ms": 3325,
+      "text": "百の顔を使い分けながらその戦場を生き抜い"
+    },
+    {
+      "id": 14,
+      "speaker": "SPEAKER_08",
+      "start": 89.259,
+      "end": 89.82,
+      "duration_ms": 560,
+      "text": "て"
+    },
+    {
+      "id": 15,
+      "speaker": "UNKNOWN",
+      "start": 89.82,
+      "end": 89.86,
+      "duration_ms": 40,
+      "text": "いた"
+    },
+    {
+      "id": 16,
+      "speaker": "SPEAKER_07",
+      "start": 92.388,
+      "end": 109.692,
+      "duration_ms": 17303,
+      "text": "でさ、パパがズラ写真を奪われたとか言ってやつ当たりしてくんの?意味わかんない。マジムカツク。ねえ、聞いてる?ロバート。ん?ああ、災難だね。ねえねえ、ロバート。私たちもいつ"
+    },
+    {
+      "id": 17,
+      "speaker": "SPEAKER_13",
+      "start": 109.692,
+      "end": 111.114,
+      "duration_ms": 1422,
+      "text": "か…カレン、僕たち別れよ"
+    },
+    {
+      "id": 18,
+      "speaker": "SPEAKER_07",
+      "start": 111.114,
+      "end": 112.536,
+      "duration_ms": 1421,
+      "text": "う"
+    },
+    {
+      "id": 19,
+      "speaker": "SPEAKER_13",
+      "start": 112.536,
+      "end": 117.423,
+      "duration_ms": 4887,
+      "text": "。え!??君の話には知性を感じない。それじゃ、"
+    },
+    {
+      "id": 20,
+      "speaker": "SPEAKER_10",
+      "start": 117.423,
+      "end": 121.349,
+      "duration_ms": 3926,
+      "text": "お幸せに。ちょっと!"
+    },
+    {
+      "id": 21,
+      "speaker": "UNKNOWN",
+      "start": 121.349,
+      "end": 121.669,
+      "duration_ms": 319,
+      "text": "ロバート!そんな急に!ロバート!"
+    },
+    {
+      "id": 22,
+      "speaker": "SPEAKER_13",
+      "start": 122.105,
+      "end": 134.083,
+      "duration_ms": 11977,
+      "text": "ごめんよ彼君たち親子にもう用はなくなったロバートという仮面も今夜限り結婚?人並みの幸せ?そんなものへの執着はス"
+    },
+    {
+      "id": 23,
+      "speaker": "SPEAKER_08",
+      "start": 134.083,
+      "end": 150.729,
+      "duration_ms": 16646,
+      "text": "パイとなった日身分証と共に処分したシ"
+    },
+    {
+      "id": 24,
+      "speaker": "UNKNOWN",
+      "start": 150.729,
+      "end": 150.829,
+      "duration_ms": 99,
+      "text": "ーアン号か"
+    },
+    {
+      "id": 25,
+      "speaker": "SPEAKER_08",
+      "start": 151.45,
+      "end": 154.657,
+      "duration_ms": 3207,
+      "text": "まもなく5番線からバーリント行きが発"
+    },
+    {
+      "id": 26,
+      "speaker": "UNKNOWN",
+      "start": 154.657,
+      "end": 154.778,
+      "duration_ms": 120,
+      "text": "車いたします"
+    },
+    {
+      "id": 27,
+      "speaker": "SPEAKER_08",
+      "start": 157.289,
+      "end": 161.473,
+      "duration_ms": 4184,
+      "text": "こんにちは、あるいはこんばんは、"
+    },
+    {
+      "id": 28,
+      "speaker": "SPEAKER_11",
+      "start": 161.473,
+      "end": 162.494,
+      "duration_ms": 1020,
+      "text": "黄昏国。先の任務ご苦労であ"
+    },
+    {
+      "id": 29,
+      "speaker": "SPEAKER_08",
+      "start": 162.494,
+      "end": 162.554,
+      "duration_ms": 60,
+      "text": "っ"
+    },
+    {
+      "id": 30,
+      "speaker": "SPEAKER_11",
+      "start": 162.554,
+      "end": 182.573,
+      "duration_ms": 20019,
+      "text": "た。おかげで大臣は命拾いし、我が国にとって利となった。さて、早速次の任務だ。標的は国家統一党総裁、ドノバン・デズモンド。東西平和を脅かす危険人物だ。君の使命は彼に近づき、その不穏"
+    },
+    {
+      "id": 31,
+      "speaker": "UNKNOWN",
+      "start": 182.573,
+      "end": 182.613,
+      "duration_ms": 39,
+      "text": "な動"
+    },
+    {
+      "id": 32,
+      "speaker": "SPEAKER_11",
+      "start": 182.613,
+      "end": 186.217,
+      "duration_ms": 3604,
+      "text": "きを探ること。そのためにまず、結婚して子供を"
+    },
+    {
+      "id": 33,
+      "speaker": "UNKNOWN",
+      "start": 186.217,
+      "end": 186.317,
+      "duration_ms": 99,
+      "text": "子さえろ。"
+    },
+    {
+      "id": 34,
+      "speaker": "SPEAKER_09",
+      "start": 187.225,
+      "end": 188.026,
+      "duration_ms": 801,
+      "text": "は"
+    },
+    {
+      "id": 35,
+      "speaker": "SPEAKER_11",
+      "start": 188.026,
+      "end": 198.098,
+      "duration_ms": 10072,
+      "text": "い?デスモンドは用心深くなかなか表舞台に顔を出さない唯一現れるのは息子が通う名門校で定期的に"
+    },
+    {
+      "id": 36,
+      "speaker": "UNKNOWN",
+      "start": 198.098,
+      "end": 198.199,
+      "duration_ms": 100,
+      "text": "開かれる懇"
+    },
+    {
+      "id": 37,
+      "speaker": "SPEAKER_11",
+      "start": 198.199,
+      "end": 211.074,
+      "duration_ms": 12875,
+      "text": "親会のみこれは政財界の大物たちが集う社交場にもなっている君は子供をこの学校へ入学させ懇親会へ潜入せなお入学までの期限が迫っているため猶予は"
+    },
+    {
+      "id": 38,
+      "speaker": "SPEAKER_08",
+      "start": 211.074,
+      "end": 214.619,
+      "duration_ms": 3544,
+      "text": "一週間とする"
+    },
+    {
+      "id": 39,
+      "speaker": "UNKNOWN",
+      "start": 214.619,
+      "end": 214.819,
+      "duration_ms": 199,
+      "text": "7日で子供を作れと!"
+    },
+    {
+      "id": 40,
+      "speaker": "SPEAKER_08",
+      "start": 217.634,
+      "end": 220.738,
+      "duration_ms": 3104,
+      "text": "オペレーションストリクス"
+    },
+    {
+      "id": 41,
+      "speaker": "SPEAKER_11",
+      "start": 221.919,
+      "end": 240.382,
+      "duration_ms": 18462,
+      "text": "今時作戦が東西の引いては世界の平和を守る鍵となる影なき英雄よ君たちエージェントの活躍が日の目を見ることはない勲章もなく新聞の片隅に乗ることもないだがそれでもその袋の上に人々の日常が成り立っていることを忘れる"
+    },
+    {
+      "id": 42,
+      "speaker": "UNKNOWN",
+      "start": 240.382,
+      "end": 240.402,
+      "duration_ms": 19,
+      "text": "な"
+    },
+    {
+      "id": 43,
+      "speaker": "SPEAKER_08",
+      "start": 241.647,
+      "end": 256.186,
+      "duration_ms": 14538,
+      "text": "いいだろ名も顔も捨てたこの黄昏に子持ちの父だろうと演じてみせる全てはより良き世界"
+    },
+    {
+      "id": 44,
+      "speaker": "UNKNOWN",
+      "start": 256.186,
+      "end": 256.206,
+      "duration_ms": 20,
+      "text": "の"
+    },
+    {
+      "id": 45,
+      "speaker": "SPEAKER_08",
+      "start": 256.206,
+      "end": 257.007,
+      "duration_ms": 800,
+      "text": "ためにこちらが"
+    },
+    {
+      "id": 46,
+      "speaker": "SPEAKER_14",
+      "start": 257.007,
+      "end": 262.615,
+      "duration_ms": 5608,
+      "text": "ファミリータイプのお部屋になります家具付き冷暖房完備それとあのお客様"
+    },
+    {
+      "id": 47,
+      "speaker": "SPEAKER_13",
+      "start": 262.615,
+      "end": 266.78,
+      "duration_ms": 4164,
+      "text": "?盗聴器なし逃走経路も"
+    },
+    {
+      "id": 48,
+      "speaker": "SPEAKER_14",
+      "start": 266.78,
+      "end": 270.605,
+      "duration_ms": 3825,
+      "text": "確保可能ここに決めますではフォージャー様こちらの書類にサイン"
+    },
+    {
+      "id": 49,
+      "speaker": "UNKNOWN",
+      "start": 270.605,
+      "end": 270.625,
+      "duration_ms": 19,
+      "text": "を"
+    },
+    {
+      "id": 50,
+      "speaker": "SPEAKER_13",
+      "start": 271.212,
+      "end": 280.044,
+      "duration_ms": 8831,
+      "text": "ロイドフォージャー職業精神科医それが俺の新しい人生愛する家族幸せな家"
+    },
+    {
+      "id": 51,
+      "speaker": "SPEAKER_14",
+      "start": 280.044,
+      "end": 286.933,
+      "duration_ms": 6889,
+      "text": "庭いいですね家族で新居お子さんは男の子?女の子?ああそれはこれか"
+    },
+    {
+      "id": 52,
+      "speaker": "SPEAKER_08",
+      "start": 286.933,
+      "end": 296.325,
+      "duration_ms": 9391,
+      "text": "ら決めますスパイにとっては全くのお荷物だ里親になりたい?"
+    },
+    {
+      "id": 53,
+      "speaker": "SPEAKER_08",
+      "start": 297.335,
+      "end": 298.937,
+      "duration_ms": 1602,
+      "text": "ええ。こちらの孤"
+    },
+    {
+      "id": 54,
+      "speaker": "SPEAKER_13",
+      "start": 298.937,
+      "end": 302.901,
+      "duration_ms": 3963,
+      "text": "児院で縁組を行ってると聞きまして。実は"
+    },
+    {
+      "id": 55,
+      "speaker": "SPEAKER_04",
+      "start": 302.901,
+      "end": 307.166,
+      "duration_ms": 4264,
+      "text": "妻との間…いいよ。どれでも好きなの持ってきな。勝手に入ってくれ"
+    },
+    {
+      "id": 56,
+      "speaker": "SPEAKER_13",
+      "start": 307.166,
+      "end": 327.088,
+      "duration_ms": 19922,
+      "text": "。劣悪な環境だな。だが、アングラな施設ほど素性のあやふやな子が多く、経歴の改ざんに都合がいい。この任務は子供さえいればなんとかなる。本当なら全て一人でこなしたいが、ウェスタリス一のスパイと謳われたこの俺も子供にまでは化けられんからな。"
+    },
+    {
+      "id": 57,
+      "speaker": "SPEAKER_13",
+      "start": 327.76,
+      "end": 331.665,
+      "duration_ms": 3905,
+      "text": "あの、できれば読み書きできる子を探しているのですが"
+    },
+    {
+      "id": 58,
+      "speaker": "SPEAKER_04",
+      "start": 331.665,
+      "end": 344.86,
+      "duration_ms": 13194,
+      "text": "。ああ、だったら。おい、アーニャ。うちで一番賢い。無口だがまあいい子さ。不気味でいけすかんガキだからな。とっとともらわれてくれりゃ願ってるで。ほら、挨拶せんか"
+    },
+    {
+      "id": 59,
+      "speaker": "SPEAKER_13",
+      "start": 344.86,
+      "end": 355.412,
+      "duration_ms": 10551,
+      "text": "。えっと、すみません。確か、イーデン校の修学年齢は6歳から。この子はどう見ても4、5歳かそうから。まっちゃん"
+    },
+    {
+      "id": 60,
+      "speaker": "UNKNOWN",
+      "start": 355.412,
+      "end": 355.472,
+      "duration_ms": 60,
+      "text": "。ん?"
+    },
+    {
+      "id": 61,
+      "speaker": "SPEAKER_04",
+      "start": 356.633,
+      "end": 357.394,
+      "duration_ms": 761,
+      "text": "お"
+    },
+    {
+      "id": 62,
+      "speaker": "SPEAKER_08",
+      "start": 357.394,
+      "end": 372.078,
+      "duration_ms": 14683,
+      "text": "前、6歳だったのか?いや、身長とか…ん?キング?クロスワード?子供には難しすぎるんじ"
+    },
+    {
+      "id": 63,
+      "speaker": "SPEAKER_13",
+      "start": 372.078,
+      "end": 374.983,
+      "duration_ms": 2905,
+      "text": "ゃないかまあ、俺にとっては子供の"
+    },
+    {
+      "id": 64,
+      "speaker": "UNKNOWN",
+      "start": 374.983,
+      "end": 375.043,
+      "duration_ms": 60,
+      "text": "お遊び"
+    },
+    {
+      "id": 65,
+      "speaker": "SPEAKER_13",
+      "start": 375.043,
+      "end": 380.011,
+      "duration_ms": 4968,
+      "text": "だろうな縦1はホメオスタシス横1は因果的平方性その下はシンプレク"
+    },
+    {
+      "id": 66,
+      "speaker": "SPEAKER_08",
+      "start": 380.011,
+      "end": 381.173,
+      "duration_ms": 1161,
+      "text": "ティック同層者像"
+    },
+    {
+      "id": 67,
+      "speaker": "SPEAKER_08",
+      "start": 385.878,
+      "end": 387.801,
+      "duration_ms": 1923,
+      "text": "できたの?"
+    },
+    {
+      "id": 68,
+      "speaker": "UNKNOWN",
+      "start": 387.801,
+      "end": 387.861,
+      "duration_ms": 60,
+      "text": "マジで"
+    },
+    {
+      "id": 69,
+      "speaker": "SPEAKER_08",
+      "start": 387.861,
+      "end": 389.943,
+      "duration_ms": 2081,
+      "text": "?恐るべき知力これ"
+    },
+    {
+      "id": 70,
+      "speaker": "SPEAKER_13",
+      "start": 389.943,
+      "end": 395.451,
+      "duration_ms": 5508,
+      "text": "なら入学試験も容易に突破できるこの子にします手続きの書類は"
+    },
+    {
+      "id": 71,
+      "speaker": "SPEAKER_04",
+      "start": 395.451,
+      "end": 397.874,
+      "duration_ms": 2423,
+      "text": "そんなんいいからさっさと引き取ってく"
+    },
+    {
+      "id": 72,
+      "speaker": "SPEAKER_13",
+      "start": 397.874,
+      "end": 407.747,
+      "duration_ms": 9872,
+      "text": "れ子作り任務達成順調すぎて逆に不安だお前はそれでいいのか"
+    },
+    {
+      "id": 73,
+      "speaker": "UNKNOWN",
+      "start": 407.747,
+      "end": 407.767,
+      "duration_ms": 19,
+      "text": "ス"
+    },
+    {
+      "id": 74,
+      "speaker": "SPEAKER_00",
+      "start": 407.767,
+      "end": 409.81,
+      "duration_ms": 2043,
+      "text": "パイミッション少女は超能力者だった"
+    },
+    {
+      "id": 75,
+      "speaker": "SPEAKER_00",
+      "start": 410.498,
+      "end": 426.034,
+      "duration_ms": 15536,
+      "text": "被験体007少女は人の心を読むことができたとある組織の実験によって偶然生み出され後に施設を逃亡保護対象を求め転々としていたいいかお嬢ちゃんい"
+    },
+    {
+      "id": 76,
+      "speaker": "SPEAKER_13",
+      "start": 426.034,
+      "end": 436.885,
+      "duration_ms": 10851,
+      "text": "いかアーニャ今日からお前はうちの子になるが周りの人たちには元々の親子だってことにするわかったか俺のことはお父様と呼ぶよう"
+    },
+    {
+      "id": 77,
+      "speaker": "SPEAKER_08",
+      "start": 436.885,
+      "end": 438.447,
+      "duration_ms": 1562,
+      "text": "に"
+    },
+    {
+      "id": 78,
+      "speaker": "SPEAKER_13",
+      "start": 438.447,
+      "end": 438.767,
+      "duration_ms": 319,
+      "text": "父よし"
+    },
+    {
+      "id": 79,
+      "speaker": "SPEAKER_10",
+      "start": 440.097,
+      "end": 442.801,
+      "duration_ms": 2704,
+      "text": "可"
+    },
+    {
+      "id": 80,
+      "speaker": "UNKNOWN",
+      "start": 442.801,
+      "end": 442.982,
+      "duration_ms": 181,
+      "text": "愛いお嬢さんね、こ"
+    },
+    {
+      "id": 81,
+      "speaker": "SPEAKER_13",
+      "start": 442.982,
+      "end": 444.424,
+      "duration_ms": 1441,
+      "text": "んにちは今日起こしてきたフォージャーで"
+    },
+    {
+      "id": 82,
+      "speaker": "SPEAKER_10",
+      "start": 444.424,
+      "end": 448.691,
+      "duration_ms": 4266,
+      "text": "す"
+    },
+    {
+      "id": 83,
+      "speaker": "SPEAKER_13",
+      "start": 448.691,
+      "end": 451.094,
+      "duration_ms": 2403,
+      "text": "ずっと前から父の子供のアーニャですいらんこと言うなほら、部屋に入ろ"
+    },
+    {
+      "id": 84,
+      "speaker": "SPEAKER_08",
+      "start": 451.094,
+      "end": 453.979,
+      "duration_ms": 2884,
+      "text": "う"
+    },
+    {
+      "id": 85,
+      "speaker": "UNKNOWN",
+      "start": 453.979,
+      "end": 453.999,
+      "duration_ms": 20,
+      "text": "な"
+    },
+    {
+      "id": 86,
+      "speaker": "SPEAKER_13",
+      "start": 453.999,
+      "end": 454.039,
+      "duration_ms": 39,
+      "text": "アー"
+    },
+    {
+      "id": 87,
+      "speaker": "SPEAKER_08",
+      "start": 454.039,
+      "end": 465.497,
+      "duration_ms": 11458,
+      "text": "ニャんち?そうだテレビ!つけてもいいぞアーニャこれ好きよりによって"
+    },
+    {
+      "id": 88,
+      "speaker": "SPEAKER_13",
+      "start": 469.797,
+      "end": 477.086,
+      "duration_ms": 7288,
+      "text": "まずは必要なものを揃えないとなそれとこいつの身分証の偽造ちょっと出かけてくるおとなしくそ"
+    },
+    {
+      "id": 89,
+      "speaker": "SPEAKER_08",
+      "start": 477.086,
+      "end": 491.603,
+      "duration_ms": 14516,
+      "text": "れ見てろぼうけんじゃないただの買い物だはいはい売ってたらな"
+    },
+    {
+      "id": 90,
+      "speaker": "SPEAKER_08",
+      "start": 492.224,
+      "end": 492.965,
+      "duration_ms": 740,
+      "text": "目立つこと"
+    },
+    {
+      "id": 91,
+      "speaker": "SPEAKER_13",
+      "start": 492.965,
+      "end": 498.754,
+      "duration_ms": 5789,
+      "text": "なくただただ普通を演じることこそスパイの神髄どこからどう見ても平凡な親子であるべ"
+    },
+    {
+      "id": 92,
+      "speaker": "SPEAKER_08",
+      "start": 498.754,
+      "end": 509.349,
+      "duration_ms": 10594,
+      "text": "し"
+    },
+    {
+      "id": 93,
+      "speaker": "UNKNOWN",
+      "start": 509.349,
+      "end": 509.79,
+      "duration_ms": 441,
+      "text": "なぜ目立つだめよ小さい子は手を繋いであげなく"
+    },
+    {
+      "id": 94,
+      "speaker": "SPEAKER_08",
+      "start": 509.79,
+      "end": 515.318,
+      "duration_ms": 5527,
+      "text": "ちゃはい片手が塞がれてはいざという時の敵襲に備えられるが"
+    },
+    {
+      "id": 95,
+      "speaker": "UNKNOWN",
+      "start": 515.318,
+      "end": 515.498,
+      "duration_ms": 180,
+      "text": "仕方ないチェッキー"
+    },
+    {
+      "id": 96,
+      "speaker": "SPEAKER_08",
+      "start": 522.127,
+      "end": 525.992,
+      "duration_ms": 3865,
+      "text": "何してる警戒警戒されるようなことした"
+    },
+    {
+      "id": 97,
+      "speaker": "SPEAKER_13",
+      "start": 525.992,
+      "end": 539.451,
+      "duration_ms": 13459,
+      "text": "か手繋ぎは早かったか嫌われてるまずいな任務完了までにこいつとは良好な関係を保っておかねば知らなくてはこの生き物について外交しかり相手を知ることが和平への第一"
+    },
+    {
+      "id": 98,
+      "speaker": "SPEAKER_08",
+      "start": 539.451,
+      "end": 541.755,
+      "duration_ms": 2303,
+      "text": "歩アー"
+    },
+    {
+      "id": 99,
+      "speaker": "UNKNOWN",
+      "start": 541.755,
+      "end": 541.975,
+      "duration_ms": 220,
+      "text": "ニャを知ると世界が平和"
+    },
+    {
+      "id": 100,
+      "speaker": "SPEAKER_08",
+      "start": 544.638,
+      "end": 551.707,
+      "duration_ms": 7068,
+      "text": "い"
+    },
+    {
+      "id": 101,
+      "speaker": "SPEAKER_13",
+      "start": 551.707,
+      "end": 554.01,
+      "duration_ms": 2302,
+      "text": "や、ピーナツが好き!ニンジンは嫌い。カリカリベーコン好き!ベーカリーはカリカリベーコンって意味じゃない"
+    },
+    {
+      "id": 102,
+      "speaker": "SPEAKER_10",
+      "start": 554.01,
+      "end": 558.096,
+      "duration_ms": 4086,
+      "text": "ぞ"
+    },
+    {
+      "id": 103,
+      "speaker": "SPEAKER_08",
+      "start": 558.096,
+      "end": 571.273,
+      "duration_ms": 13177,
+      "text": "。これください。イチダルクのものは10ペント硬貨じゃ買えないぞ。こいつ実は頭良くない。クロスワードはまぐれ。今か"
+    },
+    {
+      "id": 104,
+      "speaker": "UNKNOWN",
+      "start": 571.273,
+      "end": 571.573,
+      "duration_ms": 299,
+      "text": "らでも他の子に変えた方がいい。"
+    },
+    {
+      "id": 105,
+      "speaker": "SPEAKER_08",
+      "start": 574.203,
+      "end": 578.508,
+      "duration_ms": 4305,
+      "text": "ど"
+    },
+    {
+      "id": 106,
+      "speaker": "UNKNOWN",
+      "start": 578.508,
+      "end": 578.548,
+      "duration_ms": 39,
+      "text": "うし"
+    },
+    {
+      "id": 107,
+      "speaker": "SPEAKER_08",
+      "start": 578.548,
+      "end": 595.77,
+      "duration_ms": 17221,
+      "text": "た急に?どうすれば?"
+    },
+    {
+      "id": 108,
+      "speaker": "UNKNOWN",
+      "start": 595.77,
+      "end": 596.01,
+      "duration_ms": 240,
+      "text": "ピーナッツ買ってやるから"
+    },
+    {
+      "id": 109,
+      "speaker": "SPEAKER_08",
+      "start": 596.01,
+      "end": 603.72,
+      "duration_ms": 7710,
+      "text": "泣き止め!ダメだ理解できんこの非合理的振る舞いを解読するためにはマニュアルが必要だ"
+    },
+    {
+      "id": 110,
+      "speaker": "SPEAKER_13",
+      "start": 605.945,
+      "end": 630.97,
+      "duration_ms": 25024,
+      "text": "子育ての基本は信頼感です。叱るより受け止めよう。子供と同じ目線で。子供は自分の気持ちをうまく言葉にできません。察してあげましょう。尋問してはダメなのか。世の親たちはこんな高難度ミッションをこなしているのか。将来のために自尊心を育てよう。自分で考える力を身につけさせることで将来"
+    },
+    {
+      "id": 111,
+      "speaker": "UNKNOWN",
+      "start": 630.97,
+      "end": 630.99,
+      "duration_ms": 19,
+      "text": "。"
+    },
+    {
+      "id": 112,
+      "speaker": "SPEAKER_08",
+      "start": 634.075,
+      "end": 637.418,
+      "duration_ms": 3342,
+      "text": "どうせ任務が終"
+    },
+    {
+      "id": 113,
+      "speaker": "UNKNOWN",
+      "start": 637.418,
+      "end": 637.539,
+      "duration_ms": 120,
+      "text": "わったら孤児"
+    },
+    {
+      "id": 114,
+      "speaker": "SPEAKER_08",
+      "start": 637.539,
+      "end": 650.973,
+      "duration_ms": 13433,
+      "text": "院へ戻すただそれだけの関係なんだケンのためにお前の学力を知っておかなくちゃ"
+    },
+    {
+      "id": 115,
+      "speaker": "SPEAKER_13",
+      "start": 650.973,
+      "end": 651.453,
+      "duration_ms": 480,
+      "text": "いけないん"
+    },
+    {
+      "id": 116,
+      "speaker": "SPEAKER_10",
+      "start": 651.453,
+      "end": 657.76,
+      "duration_ms": 6307,
+      "text": "だ"
+    },
+    {
+      "id": 117,
+      "speaker": "SPEAKER_13",
+      "start": 657.76,
+      "end": 661.083,
+      "duration_ms": 3322,
+      "text": "でもテストできるもん他の人のこと、心聞けばカンニングでもするつもりかあのな、お前が入"
+    },
+    {
+      "id": 118,
+      "speaker": "SPEAKER_08",
+      "start": 661.083,
+      "end": 662.985,
+      "duration_ms": 1902,
+      "text": "学できんとに任務が失敗"
+    },
+    {
+      "id": 119,
+      "speaker": "SPEAKER_08",
+      "start": 666.661,
+      "end": 684.93,
+      "duration_ms": 18269,
+      "text": "もういい出かけてくる今日は連れて行かないからな絶対に留守番してろおいダメだと言"
+    },
+    {
+      "id": 120,
+      "speaker": "UNKNOWN",
+      "start": 684.93,
+      "end": 684.99,
+      "duration_ms": 60,
+      "text": "ったろ"
+    },
+    {
+      "id": 121,
+      "speaker": "SPEAKER_08",
+      "start": 686.388,
+      "end": 696.017,
+      "duration_ms": 9629,
+      "text": "ほらそこ!バレないと思って"
+    },
+    {
+      "id": 122,
+      "speaker": "SPEAKER_01",
+      "start": 696.017,
+      "end": 696.557,
+      "duration_ms": 539,
+      "text": "んのか!そこ!そこ!"
+    },
+    {
+      "id": 123,
+      "speaker": "UNKNOWN",
+      "start": 696.557,
+      "end": 696.637,
+      "duration_ms": 79,
+      "text": "父すごい"
+    },
+    {
+      "id": 124,
+      "speaker": "SPEAKER_01",
+      "start": 696.637,
+      "end": 700.321,
+      "duration_ms": 3684,
+      "text": "見つけてくるしっこれで出られまいで、遅くなったの"
+    },
+    {
+      "id": 125,
+      "speaker": "SPEAKER_13",
+      "start": 700.321,
+      "end": 703.564,
+      "duration_ms": 3242,
+      "text": "最終的には玄関にバリケード築いて封じ込めてやっ"
+    },
+    {
+      "id": 126,
+      "speaker": "SPEAKER_01",
+      "start": 703.564,
+      "end": 706.146,
+      "duration_ms": 2581,
+      "text": "た虐待で通報されないことを祈る"
+    },
+    {
+      "id": 127,
+      "speaker": "SPEAKER_13",
+      "start": 706.146,
+      "end": 712.152,
+      "duration_ms": 6006,
+      "text": "よ子供ってやつは何考えてるか分からん何でも泣いて済まそうとする姿勢も腹立た"
+    },
+    {
+      "id": 128,
+      "speaker": "SPEAKER_01",
+      "start": 712.152,
+      "end": 715.835,
+      "duration_ms": 3682,
+      "text": "し奴らは泣くのが仕事だぜ、黄昏さ"
+    },
+    {
+      "id": 129,
+      "speaker": "UNKNOWN",
+      "start": 715.835,
+      "end": 715.855,
+      "duration_ms": 19,
+      "text": "ん"
+    },
+    {
+      "id": 130,
+      "speaker": "SPEAKER_01",
+      "start": 715.953,
+      "end": 723.284,
+      "duration_ms": 7331,
+      "text": "それよりほら頼まれたもの願書に受験票それと入試問題手に入れるの苦労したの"
+    },
+    {
+      "id": 131,
+      "speaker": "SPEAKER_13",
+      "start": 723.284,
+      "end": 727.45,
+      "duration_ms": 4166,
+      "text": "よ助かるよフランキー答え丸暗記させればさすがに何とかなるだ"
+    },
+    {
+      "id": 132,
+      "speaker": "SPEAKER_01",
+      "start": 727.45,
+      "end": 743.293,
+      "duration_ms": 15842,
+      "text": "ろうそうそうお前の娘孤児院にはなかった過去の記録漁ってきた出生に関するものはなし年齢も両親も不明ここ1年ちょいの情報しかなかったが4回も里子に出されては戻されてる施設も2度移ってるし"
+    },
+    {
+      "id": 133,
+      "speaker": "SPEAKER_13",
+      "start": 743.965,
+      "end": 747.689,
+      "duration_ms": 3723,
+      "text": "アーニャ・ウィリアムズ、アーニャ・レブスキー、"
+    },
+    {
+      "id": 134,
+      "speaker": "SPEAKER_01",
+      "start": 747.689,
+      "end": 759.502,
+      "duration_ms": 11812,
+      "text": "アーニャ・ロッシュ。コロコロ名前書いて、お似合いの親子じゃんか。え?冗談だよ。任務だったな。子供とはいえ、慰安嬢を抱くとろくなことにならんからな"
+    },
+    {
+      "id": 135,
+      "speaker": "SPEAKER_13",
+      "start": 759.502,
+      "end": 759.922,
+      "duration_ms": 420,
+      "text": "。忠告"
+    },
+    {
+      "id": 136,
+      "speaker": "SPEAKER_01",
+      "start": 759.922,
+      "end": 765.949,
+      "duration_ms": 6026,
+      "text": "どうも。おい、おだーい!ったか、スパイってやつも何考"
+    },
+    {
+      "id": 137,
+      "speaker": "SPEAKER_08",
+      "start": 765.949,
+      "end": 767.07,
+      "duration_ms": 1121,
+      "text": "えてるかわからん。"
+    },
+    {
+      "id": 138,
+      "speaker": "SPEAKER_08",
+      "start": 773.783,
+      "end": 780.552,
+      "duration_ms": 6769,
+      "text": "つ"
+    },
+    {
+      "id": 139,
+      "speaker": "SPEAKER_13",
+      "start": 780.552,
+      "end": 784.057,
+      "duration_ms": 3504,
+      "text": "まんないスパイを持ってたのと違うアーニャ爆弾取り返したいのにスパイ道具をいじられてはかなわんから"
+    },
+    {
+      "id": 140,
+      "speaker": "UNKNOWN",
+      "start": 784.057,
+      "end": 784.077,
+      "duration_ms": 19,
+      "text": "鍵"
+    },
+    {
+      "id": 141,
+      "speaker": "SPEAKER_13",
+      "start": 784.077,
+      "end": 784.437,
+      "duration_ms": 360,
+      "text": "かけとこう番"
+    },
+    {
+      "id": 142,
+      "speaker": "SPEAKER_08",
+      "start": 784.437,
+      "end": 803.102,
+      "duration_ms": 18664,
+      "text": "号は610爆"
+    },
+    {
+      "id": 143,
+      "speaker": "UNKNOWN",
+      "start": 803.102,
+      "end": 803.402,
+      "duration_ms": 300,
+      "text": "弾爆弾爆弾爆弾秘密通信秘密秘密"
+    },
+    {
+      "id": 144,
+      "speaker": "SPEAKER_08",
+      "start": 805.711,
+      "end": 807.934,
+      "duration_ms": 2222,
+      "text": "ボス、新しい通信を傍受し"
+    },
+    {
+      "id": 145,
+      "speaker": "SPEAKER_12",
+      "start": 807.934,
+      "end": 821.371,
+      "duration_ms": 13437,
+      "text": "ました西の暗号かいえ、平文のようですえっと、黄昏三条黄昏三条!??西の組織が使ってる"
+    },
+    {
+      "id": 146,
+      "speaker": "SPEAKER_08",
+      "start": 821.371,
+      "end": 821.391,
+      "duration_ms": 19,
+      "text": "周"
+    },
+    {
+      "id": 147,
+      "speaker": "SPEAKER_12",
+      "start": 821.391,
+      "end": 822.512,
+      "duration_ms": 1120,
+      "text": "波数ですあ、また!お兄さん"
+    },
+    {
+      "id": 148,
+      "speaker": "SPEAKER_08",
+      "start": 822.512,
+      "end": 834.367,
+      "duration_ms": 11855,
+      "text": "、こちら発信源の特性急げ!貴様、俺がスパイだと知った"
+    },
+    {
+      "id": 149,
+      "speaker": "UNKNOWN",
+      "start": 834.367,
+      "end": 834.587,
+      "duration_ms": 220,
+      "text": "からには消えてもらう!"
+    },
+    {
+      "id": 150,
+      "speaker": "SPEAKER_10",
+      "start": 836.609,
+      "end": 842.116,
+      "duration_ms": 5506,
+      "text": "ア"
+    },
+    {
+      "id": 151,
+      "speaker": "SPEAKER_15",
+      "start": 842.116,
+      "end": 847.703,
+      "duration_ms": 5586,
+      "text": "ーニャもエスパーだってバレたら出てかなくちゃアーニャその力のことは誰にも話してはいけないよさあ勉強の時間だ"
+    },
+    {
+      "id": 152,
+      "speaker": "SPEAKER_10",
+      "start": 847.703,
+      "end": 850.888,
+      "duration_ms": 3185,
+      "text": "よアーニャ絵描きしたい"
+    },
+    {
+      "id": 153,
+      "speaker": "SPEAKER_15",
+      "start": 850.888,
+      "end": 858.157,
+      "duration_ms": 7269,
+      "text": "そんな幼稚なことはしなくていいお前の力は世界の平和に役立てなくては泣いてる暇"
+    },
+    {
+      "id": 154,
+      "speaker": "SPEAKER_08",
+      "start": 858.157,
+      "end": 860.44,
+      "duration_ms": 2283,
+      "text": "なんてないぞ遊んでないで勉強だ"
+    },
+    {
+      "id": 155,
+      "speaker": "SPEAKER_08",
+      "start": 865.364,
+      "end": 893.856,
+      "duration_ms": 28491,
+      "text": "あ"
+    },
+    {
+      "id": 156,
+      "speaker": "UNKNOWN",
+      "start": 893.856,
+      "end": 894.357,
+      "duration_ms": 500,
+      "text": "いつ部屋散らかしてないだろうなそうだったこれをどか"
+    },
+    {
+      "id": 157,
+      "speaker": "SPEAKER_08",
+      "start": 894.357,
+      "end": 894.797,
+      "duration_ms": 440,
+      "text": "さねばん?こいつら!"
+    },
+    {
+      "id": 158,
+      "speaker": "SPEAKER_08",
+      "start": 895.891,
+      "end": 906.865,
+      "duration_ms": 10974,
+      "text": "アーニャ!アーニャ!さらわれたこいつらの仲間が何のためにすぐに探し"
+    },
+    {
+      "id": 159,
+      "speaker": "SPEAKER_13",
+      "start": 906.865,
+      "end": 917.779,
+      "duration_ms": 10913,
+      "text": "て冷静になれ状況から見て敵は俺がスパイであることを知った今すぐ身を隠さねば危険"
+    },
+    {
+      "id": 160,
+      "speaker": "SPEAKER_08",
+      "start": 917.779,
+      "end": 925.729,
+      "duration_ms": 7950,
+      "text": "だアーニャは子供を他にいくらでもいる位置から仕切り直してこのガキは何だ"
+    },
+    {
+      "id": 161,
+      "speaker": "SPEAKER_08",
+      "start": 927.11,
+      "end": 929.213,
+      "duration_ms": 2102,
+      "text": "まさか黄昏"
+    },
+    {
+      "id": 162,
+      "speaker": "SPEAKER_06",
+      "start": 929.213,
+      "end": 937.705,
+      "duration_ms": 8492,
+      "text": "のわかりません発信源の部屋にいたので念のため通信の部屋の外にバリケード築いて立てこもってまし"
+    },
+    {
+      "id": 163,
+      "speaker": "SPEAKER_03",
+      "start": 937.705,
+      "end": 947.68,
+      "duration_ms": 9974,
+      "text": "たなんで外さあまあいい人質として使えそうならこいつを盾に取って外務大臣の面を黄昏本人に直に奪ってこさせて"
+    },
+    {
+      "id": 164,
+      "speaker": "UNKNOWN",
+      "start": 947.68,
+      "end": 947.7,
+      "duration_ms": 20,
+      "text": "や"
+    },
+    {
+      "id": 165,
+      "speaker": "SPEAKER_06",
+      "start": 947.7,
+      "end": 951.305,
+      "duration_ms": 3604,
+      "text": "るボス面はもう諦めた"
+    },
+    {
+      "id": 166,
+      "speaker": "UNKNOWN",
+      "start": 951.305,
+      "end": 951.345,
+      "duration_ms": 40,
+      "text": "方が"
+    },
+    {
+      "id": 167,
+      "speaker": "SPEAKER_03",
+      "start": 952.203,
+      "end": 962.858,
+      "duration_ms": 10654,
+      "text": "政治には透明性が大切面は良くない大人でないピストルそれに大臣はこそこそと西に肩入れする売国奴だ売国奴を"
+    },
+    {
+      "id": 168,
+      "speaker": "SPEAKER_09",
+      "start": 962.858,
+      "end": 970.448,
+      "duration_ms": 7590,
+      "text": "擁"
+    },
+    {
+      "id": 169,
+      "speaker": "SPEAKER_08",
+      "start": 970.448,
+      "end": 974.954,
+      "duration_ms": 4505,
+      "text": "護する奴も売国奴だ本物の悪い人ボス家を張ってたグウェンたちが戻ってきた男を捕らえまし"
+    },
+    {
+      "id": 170,
+      "speaker": "SPEAKER_09",
+      "start": 974.954,
+      "end": 975.375,
+      "duration_ms": 421,
+      "text": "た"
+    },
+    {
+      "id": 171,
+      "speaker": "SPEAKER_09",
+      "start": 977.887,
+      "end": 980.51,
+      "duration_ms": 2623,
+      "text": "ええ、素人の動きじゃなかっ"
+    },
+    {
+      "id": 172,
+      "speaker": "SPEAKER_03",
+      "start": 980.51,
+      "end": 981.652,
+      "duration_ms": 1142,
+      "text": "た"
+    },
+    {
+      "id": 173,
+      "speaker": "SPEAKER_02",
+      "start": 981.652,
+      "end": 982.313,
+      "duration_ms": 660,
+      "text": "。"
+    },
+    {
+      "id": 174,
+      "speaker": "UNKNOWN",
+      "start": 982.313,
+      "end": 982.333,
+      "duration_ms": 19,
+      "text": "本"
+    },
+    {
+      "id": 175,
+      "speaker": "SPEAKER_03",
+      "start": 982.333,
+      "end": 992.286,
+      "duration_ms": 9952,
+      "text": "物ですよ。向こうで休んでろ。さてと、それじゃあ黄昏君。"
+    },
+    {
+      "id": 176,
+      "speaker": "UNKNOWN",
+      "start": 992.286,
+      "end": 992.486,
+      "duration_ms": 200,
+      "text": "横撮りした写真を返し"
+    },
+    {
+      "id": 177,
+      "speaker": "SPEAKER_09",
+      "start": 992.486,
+      "end": 998.294,
+      "duration_ms": 5807,
+      "text": "てもらおうか。どういうことだ、今!娘がいないぞ!"
+    },
+    {
+      "id": 178,
+      "speaker": "SPEAKER_13",
+      "start": 998.294,
+      "end": 1002.579,
+      "duration_ms": 4284,
+      "text": "またやられんしか!こんなリスクを犯してまで、女の子と敵地に。スパイ失格だ"
+    },
+    {
+      "id": 179,
+      "speaker": "SPEAKER_09",
+      "start": 1002.579,
+      "end": 1004.402,
+      "duration_ms": 1823,
+      "text": "。"
+    },
+    {
+      "id": 180,
+      "speaker": "UNKNOWN",
+      "start": 1004.402,
+      "end": 1004.502,
+      "duration_ms": 99,
+      "text": "父!父よ!"
+    },
+    {
+      "id": 181,
+      "speaker": "SPEAKER_09",
+      "start": 1004.92,
+      "end": 1007.103,
+      "duration_ms": 2182,
+      "text": "大丈夫、おじさん何もし"
+    },
+    {
+      "id": 182,
+      "speaker": "SPEAKER_08",
+      "start": 1007.103,
+      "end": 1009.506,
+      "duration_ms": 2403,
+      "text": "な"
+    },
+    {
+      "id": 183,
+      "speaker": "UNKNOWN",
+      "start": 1009.506,
+      "end": 1009.546,
+      "duration_ms": 40,
+      "text": "い怖"
+    },
+    {
+      "id": 184,
+      "speaker": "SPEAKER_13",
+      "start": 1009.546,
+      "end": 1009.586,
+      "duration_ms": 39,
+      "text": "くな"
+    },
+    {
+      "id": 185,
+      "speaker": "SPEAKER_08",
+      "start": 1009.586,
+      "end": 1012.05,
+      "duration_ms": 2463,
+      "text": "いよだからガキは"
+    },
+    {
+      "id": 186,
+      "speaker": "SPEAKER_13",
+      "start": 1012.05,
+      "end": 1031.215,
+      "duration_ms": 19164,
+      "text": "…子供が泣いていると腹が立つ理由がなんとなくわかったぞ小さかった頃の自分を思い出すからだ誰も救いの手を差し伸べてくれない孤独や絶望とただ泣くことしかできない無力感捨て去った"
+    },
+    {
+      "id": 187,
+      "speaker": "SPEAKER_08",
+      "start": 1031.215,
+      "end": 1034.78,
+      "duration_ms": 3565,
+      "text": "と思った過去の自分と無意識に重ねていたのだらいや、それ"
+    },
+    {
+      "id": 188,
+      "speaker": "UNKNOWN",
+      "start": 1034.78,
+      "end": 1034.86,
+      "duration_ms": 79,
+      "text": "どころか"
+    },
+    {
+      "id": 189,
+      "speaker": "SPEAKER_08",
+      "start": 1038.485,
+      "end": 1041.031,
+      "duration_ms": 2546,
+      "text": "あのなお嬢"
+    },
+    {
+      "id": 190,
+      "speaker": "UNKNOWN",
+      "start": 1041.031,
+      "end": 1041.051,
+      "duration_ms": 19,
+      "text": "ち"
+    },
+    {
+      "id": 191,
+      "speaker": "SPEAKER_08",
+      "start": 1041.051,
+      "end": 1042.936,
+      "duration_ms": 1884,
+      "text": "ゃんあのなアーニャちゃんおじ"
+    },
+    {
+      "id": 192,
+      "speaker": "SPEAKER_02",
+      "start": 1042.936,
+      "end": 1050.213,
+      "duration_ms": 7277,
+      "text": "さんたち実はプロの鬼ごっこ集団でね才能がありそうな人を見つけてはいきなり勝負を挑んでるん"
+    },
+    {
+      "id": 193,
+      "speaker": "UNKNOWN",
+      "start": 1050.213,
+      "end": 1050.233,
+      "duration_ms": 19,
+      "text": "だ"
+    },
+    {
+      "id": 194,
+      "speaker": "SPEAKER_10",
+      "start": 1051.411,
+      "end": 1054.015,
+      "duration_ms": 2604,
+      "text": "父"
+    },
+    {
+      "id": 195,
+      "speaker": "SPEAKER_02",
+      "start": 1054.015,
+      "end": 1062.69,
+      "duration_ms": 8674,
+      "text": "嘘つきいいかい?このまま真っ直ぐ行って通りを右にずっと歩くと警察署があるそこで警察の人にこれを渡せたら君の勝ち"
+    },
+    {
+      "id": 196,
+      "speaker": "SPEAKER_13",
+      "start": 1062.69,
+      "end": 1065.475,
+      "duration_ms": 2784,
+      "text": "だ分かった?これを見せればより良い孤児院に保護しても"
+    },
+    {
+      "id": 197,
+      "speaker": "UNKNOWN",
+      "start": 1065.475,
+      "end": 1065.515,
+      "duration_ms": 40,
+      "text": "らえ"
+    },
+    {
+      "id": 198,
+      "speaker": "SPEAKER_13",
+      "start": 1065.515,
+      "end": 1069.501,
+      "duration_ms": 3985,
+      "text": "る計画は子供に頼らない別の方法で練り直"
+    },
+    {
+      "id": 199,
+      "speaker": "SPEAKER_09",
+      "start": 1069.501,
+      "end": 1071.705,
+      "duration_ms": 2203,
+      "text": "そうよし行け!"
+    },
+    {
+      "id": 200,
+      "speaker": "UNKNOWN",
+      "start": 1071.705,
+      "end": 1071.765,
+      "duration_ms": 60,
+      "text": "早く!"
+    },
+    {
+      "id": 201,
+      "speaker": "SPEAKER_08",
+      "start": 1073.163,
+      "end": 1093.253,
+      "duration_ms": 20089,
+      "text": "スパイ失格違う失態なのはあの子を危険に巻き込んだことだそうだった子供が泣かない世界それを作りたくて俺はスパイになったんだこの野郎絶対に逃がすな"
+    },
+    {
+      "id": 202,
+      "speaker": "SPEAKER_09",
+      "start": 1093.253,
+      "end": 1095.036,
+      "duration_ms": 1783,
+      "text": "引きずり出してその面晒して"
+    },
+    {
+      "id": 203,
+      "speaker": "SPEAKER_09",
+      "start": 1096.298,
+      "end": 1102.059,
+      "duration_ms": 5760,
+      "text": "トラップ!"
+    },
+    {
+      "id": 204,
+      "speaker": "UNKNOWN",
+      "start": 1102.059,
+      "end": 1102.259,
+      "duration_ms": 200,
+      "text": "いつの間に!なんだこ"
+    },
+    {
+      "id": 205,
+      "speaker": "SPEAKER_09",
+      "start": 1102.259,
+      "end": 1103.885,
+      "duration_ms": 1625,
+      "text": "れ小麦粉!た、黄昏!銃はよせ"
+    },
+    {
+      "id": 206,
+      "speaker": "SPEAKER_08",
+      "start": 1103.885,
+      "end": 1108.401,
+      "duration_ms": 4516,
+      "text": "!爆発するぞ!"
+    },
+    {
+      "id": 207,
+      "speaker": "SPEAKER_08",
+      "start": 1119.248,
+      "end": 1124.155,
+      "duration_ms": 4906,
+      "text": "振"
+    },
+    {
+      "id": 208,
+      "speaker": "SPEAKER_13",
+      "start": 1124.155,
+      "end": 1125.757,
+      "duration_ms": 1602,
+      "text": "り向いたら殺"
+    },
+    {
+      "id": 209,
+      "speaker": "UNKNOWN",
+      "start": 1125.757,
+      "end": 1126.097,
+      "duration_ms": 339,
+      "text": "すなれこんにちはあるいはこんばんは"
+    },
+    {
+      "id": 210,
+      "speaker": "SPEAKER_13",
+      "start": 1126.097,
+      "end": 1151.798,
+      "duration_ms": 25701,
+      "text": "エドガーさんカレンは元気かいなぜ娘の名を知ってるさそれがスパイの仕事だ身長体重足のサイズ好きな食べ物から体中のほくろの数までお前に比べりゃ可愛いもんだが犯罪行為の数々もなバカ言え娘がそんなエドがお前が娘思いなのもよく知っているいいか彼女がささやかな日常を送れる"
+    },
+    {
+      "id": 211,
+      "speaker": "SPEAKER_08",
+      "start": 1151.798,
+      "end": 1158.23,
+      "duration_ms": 6432,
+      "text": "ことを願うが二度と俺に関わるわかったらとっとと家へ帰"
+    },
+    {
+      "id": 212,
+      "speaker": "UNKNOWN",
+      "start": 1158.23,
+      "end": 1158.25,
+      "duration_ms": 19,
+      "text": "れ"
+    },
+    {
+      "id": 213,
+      "speaker": "SPEAKER_08",
+      "start": 1173.788,
+      "end": 1179.094,
+      "duration_ms": 5306,
+      "text": "ア"
+    },
+    {
+      "id": 214,
+      "speaker": "SPEAKER_13",
+      "start": 1179.094,
+      "end": 1186.944,
+      "duration_ms": 7849,
+      "text": "ーニャ父!父!お前なんで、あ、いや勝手に家出て何してんだいや、俺は偶然そこまで買い物に来たんだが潰れちゃったみたいだ"
+    },
+    {
+      "id": 215,
+      "speaker": "SPEAKER_08",
+      "start": 1186.944,
+      "end": 1202.343,
+      "duration_ms": 15399,
+      "text": "な父すごい嘘つきアーニャおじさんたちと鬼ごっこしてたそうか、楽しかったかちょっと怖かったアーニャお家帰り"
+    },
+    {
+      "id": 216,
+      "speaker": "UNKNOWN",
+      "start": 1202.343,
+      "end": 1202.563,
+      "duration_ms": 220,
+      "text": "たい父とアーニャのお家"
+    },
+    {
+      "id": 217,
+      "speaker": "SPEAKER_10",
+      "start": 1203.488,
+      "end": 1209.72,
+      "duration_ms": 6231,
+      "text": "い"
+    },
+    {
+      "id": 218,
+      "speaker": "SPEAKER_01",
+      "start": 1209.72,
+      "end": 1211.544,
+      "duration_ms": 1824,
+      "text": "いのか?置いてかれたらアーニャ涙出る4回も里子に出されては戻されて"
+    },
+    {
+      "id": 219,
+      "speaker": "SPEAKER_08",
+      "start": 1211.544,
+      "end": 1214.289,
+      "duration_ms": 2744,
+      "text": "る"
+    },
+    {
+      "id": 220,
+      "speaker": "UNKNOWN",
+      "start": 1214.289,
+      "end": 1214.329,
+      "duration_ms": 39,
+      "text": "アー"
+    },
+    {
+      "id": 221,
+      "speaker": "SPEAKER_08",
+      "start": 1214.329,
+      "end": 1220.782,
+      "duration_ms": 6452,
+      "text": "ニャ・ウィリアムズアーニャ・レブスキーアーニャ・ロッシュそうかじゃあ帰"
+    },
+    {
+      "id": 222,
+      "speaker": "UNKNOWN",
+      "start": 1220.782,
+      "end": 1220.822,
+      "duration_ms": 39,
+      "text": "ろう"
+    },
+    {
+      "id": 223,
+      "speaker": "SPEAKER_08",
+      "start": 1225.628,
+      "end": 1228.854,
+      "duration_ms": 3226,
+      "text": "だがあの家は危ないから引っ越そう昨日毒"
+    },
+    {
+      "id": 224,
+      "speaker": "SPEAKER_13",
+      "start": 1228.854,
+      "end": 1229.314,
+      "duration_ms": 460,
+      "text": "蛇が出"
+    },
+    {
+      "id": 225,
+      "speaker": "SPEAKER_10",
+      "start": 1229.314,
+      "end": 1237.729,
+      "duration_ms": 8414,
+      "text": "たんだ蛇嫌い父ものすご"
+    },
+    {
+      "id": 226,
+      "speaker": "UNKNOWN",
+      "start": 1237.729,
+      "end": 1237.929,
+      "duration_ms": 200,
+      "text": "い嘘つきでもかっこい"
+    },
+    {
+      "id": 227,
+      "speaker": "SPEAKER_13",
+      "start": 1237.929,
+      "end": 1242.978,
+      "duration_ms": 5048,
+      "text": "い嘘つきアーニャお城に住みたい売りに出てたらな新居に移ったら勉強だぞ今"
+    },
+    {
+      "id": 228,
+      "speaker": "SPEAKER_08",
+      "start": 1242.978,
+      "end": 1245.743,
+      "duration_ms": 2764,
+      "text": "度のは答え見て覚えるだけだ簡"
+    },
+    {
+      "id": 229,
+      "speaker": "UNKNOWN",
+      "start": 1245.743,
+      "end": 1245.763,
+      "duration_ms": 19,
+      "text": "単"
+    },
+    {
+      "id": 230,
+      "speaker": "SPEAKER_08",
+      "start": 1256.83,
+      "end": 1270.027,
+      "duration_ms": 13197,
+      "text": "では試験始め頼んだぞアーニャ頑張"
+    },
+    {
+      "id": 231,
+      "speaker": "UNKNOWN",
+      "start": 1270.027,
+      "end": 1270.047,
+      "duration_ms": 19,
+      "text": "れ"
+    },
+    {
+      "id": 232,
+      "speaker": "SPEAKER_08",
+      "start": 1284.877,
+      "end": 1309.72,
+      "duration_ms": 24843,
+      "text": "計212計212あった!合格だ!でかした!偉い偉い!気が抜けてたまった疲労がどっときた気を抜いただとこの俺がどうかしてしまったな"
+    },
+    {
+      "id": 233,
+      "speaker": "SPEAKER_08",
+      "start": 1315.657,
+      "end": 1345.663,
+      "duration_ms": 30006,
+      "text": "手壊れかかったこのお邪魔なわきで出会ったまだ秘密を抱えて"
+    },
+    {
+      "id": 234,
+      "speaker": "SPEAKER_08",
+      "start": 1350.301,
+      "end": 1377.308,
+      "duration_ms": 27007,
+      "text": "私の"
+    },
+    {
+      "id": 235,
+      "speaker": "UNKNOWN",
+      "start": 1377.308,
+      "end": 1377.388,
+      "duration_ms": 79,
+      "text": "居場所は"
+    },
+    {
+      "id": 236,
+      "speaker": "SPEAKER_08",
+      "start": 1379.545,
+      "end": 1385.415,
+      "duration_ms": 5869,
+      "text": "これ、お父さんかお母さんに渡してね。存在しない。あ、"
+    },
+    {
+      "id": 237,
+      "speaker": "UNKNOWN",
+      "start": 1385.415,
+      "end": 1385.556,
+      "duration_ms": 141,
+      "text": "そう、ごめん。"
+    },
+    {
+      "id": 238,
+      "speaker": "SPEAKER_08",
+      "start": 1409.093,
+      "end": 1420.043,
+      "duration_ms": 10949,
+      "text": "俺の命狙ってんのか!他人がいる前で眠ってしまうとは…いかん。気を引き"
+    },
+    {
+      "id": 239,
+      "speaker": "UNKNOWN",
+      "start": 1420.043,
+      "end": 1420.083,
+      "duration_ms": 40,
+      "text": "締め"
+    },
+    {
+      "id": 240,
+      "speaker": "SPEAKER_08",
+      "start": 1420.083,
+      "end": 1424.787,
+      "duration_ms": 4703,
+      "text": "直さんと。E電工から案内状だ。"
+    },
+    {
+      "id": 241,
+      "speaker": "SPEAKER_13",
+      "start": 1424.787,
+      "end": 1434.655,
+      "duration_ms": 9867,
+      "text": "どうした、父?二次審査は三者面談。必ず両親と三人で出席のこと。例外"
+    },
+    {
+      "id": 242,
+      "speaker": "SPEAKER_08",
+      "start": 1434.655,
+      "end": 1438.899,
+      "duration_ms": 4243,
+      "text": "は認めない。"
+    },
+    {
+      "id": 243,
+      "speaker": "UNKNOWN",
+      "start": 1438.899,
+      "end": 1438.999,
+      "duration_ms": 100,
+      "text": "存在信頼。"
+    },
+    {
+      "id": 244,
+      "speaker": "SPEAKER_08",
+      "start": 1450.353,
+      "end": 1450.758,
+      "duration_ms": 404,
+      "text": "ん"
+    },
+    {
+      "id": 245,
+      "speaker": "UNKNOWN",
+      "start": 1450.758,
+      "end": 1450.779,
+      "duration_ms": 20,
+      "text": "ん"
+    }
+  ]
+}

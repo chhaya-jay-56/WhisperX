@@ -1,0 +1,87 @@
+# Sensitive Information
+.env
+.env.local
+.env.*.local
+hf_token.txt
+huggingface_token.txt
+*.key
+*.pem
+config.json
+secrets.json
+
+# API Keys and Tokens
+*_token
+*_key
+*_secret
+.hftoken
+.token
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Data Files (potentially large or sensitive)
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mkv
+*.flac
+*.m4a
+output/
+outputs/
+data/
+datasets/
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store

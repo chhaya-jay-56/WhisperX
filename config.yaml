@@ -1,0 +1,15 @@
+# Dubbing Pipeline Configuration
+
+gemini:
+  api_key: "AIzaSyDxIEP_IFTV9uQqOcV0COq14NentyYExU4"
+  model: "gemini-1.5-flash"
+
+translation:
+  target_language: "en"
+  num_candidates: 3
+  max_duration_deviation: 15
+  temperature: 0.7
+
+output:
+  directory: "output"
+  include_word_alignments: true
